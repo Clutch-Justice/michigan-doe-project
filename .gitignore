@@ -1,0 +1,11 @@
+# Case data never leaves your machine
+data/*
+!data/README.md
+!data/templates/
+!data/templates/*.csv
+*.xlsx
+*.numbers
+screenshots/
+__pycache__/
+.pytest_cache/
+.DS_Store
